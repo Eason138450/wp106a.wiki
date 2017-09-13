@@ -6,7 +6,7 @@
 * 學習使用 github
   *   fork 功能
   *   markdown 撰寫
-  *   [page 1]
+  *   [page 1](page 1)
 ## 第二週
 
 ## 第三週
